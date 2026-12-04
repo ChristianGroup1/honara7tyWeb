@@ -76,10 +76,10 @@ export const metadata: Metadata = {
       "احفظ آيات الكتاب المقدس، التزم بخلوّتك اليومية، وتابع تقدمك بطريقة بسيطة ومُشجعة.",
     images: [
       {
-        url: "/opengraph-image",
-        width: 1200,
-        height: 630,
-        alt: "هنا راحتى — احفظ كلمة الله وثبّت عادة خلوة كل يوم",
+        url: "/images/play/feature_graphic_1024x500.png",
+        width: 1024,
+        height: 500,
+        alt: "هنا راحتى — وقت هادئ مع كلمة الله كل يوم",
       },
     ],
   },
@@ -88,7 +88,7 @@ export const metadata: Metadata = {
     title: "Honara7ty | وقتك اليومي مع الله",
     description:
       "احفظ آيات الكتاب المقدس، التزم بخلوّتك اليومية، وتابع تقدمك بالنجوم والشارات.",
-    images: ["/opengraph-image"],
+    images: ["/images/play/feature_graphic_1024x500.png"],
   },
 };
 

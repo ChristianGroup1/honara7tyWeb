@@ -3,15 +3,14 @@ import Link from "next/link";
 import logo from "@/public/logo.png";
 import googlePlayBadge from "@/public/google-play-badge.svg";
 import appStoreBadge from "@/public/app-store-badge.svg";
-import shot1 from "@/public/images/sm/1.webp";
-import shot2 from "@/public/images/sm/2.webp";
-import shot3 from "@/public/images/sm/3.webp";
-import shot4 from "@/public/images/sm/4.webp";
-import shot5 from "@/public/images/sm/5.webp";
-import shot6 from "@/public/images/sm/6.webp";
-import shot7 from "@/public/images/sm/7.webp";
-import shot8 from "@/public/images/sm/8.webp";
-import shot9 from "@/public/images/sm/9.webp";
+import shot1 from "@/public/images/play/01.png";
+import shot2 from "@/public/images/play/02.png";
+import shot3 from "@/public/images/play/03.png";
+import shot4 from "@/public/images/play/04.png";
+import shot5 from "@/public/images/play/05.png";
+import shot6 from "@/public/images/play/06.png";
+import shot7 from "@/public/images/play/07.png";
+import shot8 from "@/public/images/play/08.png";
 import Reveal from "./components/Reveal";
 import Faq, { FAQ_ITEMS } from "./components/Faq";
 import ThemeToggle from "./components/ThemeToggle";
@@ -24,48 +23,44 @@ const APP_STORE_URL = "https://apps.apple.com/eg/app/id6799511461";
 const APP_SHOTS = [
   {
     src: shot1,
-    caption: "الرئيسية",
-    alt: "الشاشة الرئيسية في تطبيق هنا راحتى",
-  },
-
-  {
-    src: shot4,
-    caption: "حفظ الكتاب المقدس",
-    alt: "اختيار جزء لحفظه من الكتاب المقدس",
-  },
-  {
-    src: shot9,
-    caption: "اختبارات الحفظ",
-    alt: "اختبار تسميع وحفظ نص الكتاب المقدس",
-  },
-  {
-    src: shot6,
-    caption: "شرح الخلوة",
-    alt: "محتوى شرح الخلوة والقراءة المنتظمة",
-  },
-  {
-    src: shot8,
-    caption: "متابعة الالتزام",
-    alt: "تقويم متابعة الالتزام اليومي بالخلوة",
+    caption: "وقتك مع كلمة الله",
+    alt: "وقت هادئ مع كلمة الله كل يوم في تطبيق هنا راحتى",
   },
   {
     src: shot2,
-    caption: "قراءة الكتاب المقدس",
-    alt: "شاشة قراءة الكتاب المقدس داخل تطبيق هنا راحتى",
+    caption: "صلواتك وتأملاتك",
+    alt: "الشاشة الرئيسية مع سؤال اليوم والصلاة والتأملات",
   },
   {
     src: shot3,
     caption: "خطة القراءة اليومية",
-    alt: "إعداد وقت وخطة القراءة اليومية في تطبيق هنا راحتى",
+    alt: "إعداد وقت الخلوة وخطة القراءة اليومية",
   },
-
+  {
+    src: shot4,
+    caption: "حفظ الآيات",
+    alt: "طرق متعددة لحفظ آيات الكتاب المقدس وتسميعها",
+  },
   {
     src: shot5,
-    caption: "مراجعة الحفظ",
-    alt: "نتيجة اختبار حفظ الكتاب المقدس",
+    caption: "متابعة الالتزام",
+    alt: "تقويم متابعة الالتزام اليومي بالخلوة الروحية",
   },
-
-  { src: shot7, caption: "الإنجازات", alt: "شاشة الإنجازات والثبات الروحي" },
+  {
+    src: shot6,
+    caption: "الإنجازات",
+    alt: "نقاط وأوسمة وشجرة نمو للرحلة الروحية",
+  },
+  {
+    src: shot7,
+    caption: "قراءة الكتاب المقدس",
+    alt: "شاشة قراءة الكتاب المقدس بخط مريح",
+  },
+  {
+    src: shot8,
+    caption: "شرح الخلوة",
+    alt: "مقالات وإرشادات لبدء الخلوة الروحية",
+  },
 ] as const;
 
 function Icon({ d, size = 26 }: { d: string; size?: number }) {
@@ -133,7 +128,7 @@ function PhoneMockup() {
       </span>
       <Image
         className="hero-app-shot"
-        src={shot1}
+        src={shot2}
         alt="الشاشة الرئيسية لتطبيق هنا راحتى"
         priority
         sizes="(max-width: 760px) 78vw, 290px"

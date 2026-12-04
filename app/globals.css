@@ -303,7 +303,6 @@ h1 {
   display: block;
   width: 100%;
   height: auto;
-  clip-path: inset(2.8% 0.4% 2.8% 0.4% round 11% / 5.2%);
   filter: drop-shadow(0 30px 34px rgba(0, 0, 0, 0.42));
 }
 
@@ -951,7 +950,6 @@ footer .text-link {
   display: block;
   width: 100%;
   height: auto;
-  clip-path: inset(2.8% 0.4% 2.8% 0.4% round 11% / 5.2%);
   filter: drop-shadow(0 20px 20px rgba(10, 17, 36, 0.2));
   transition:
     transform 0.25s ease,
